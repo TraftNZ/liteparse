@@ -2158,7 +2158,7 @@ dependencies = [
 [[package]]
 name = "lopdf"
 version = "0.38.0"
-source = "git+https://github.com/TraftNZ/lopdf?rev=2a30f557a8fa3c171110db313924315e470c8cf9#2a30f557a8fa3c171110db313924315e470c8cf9"
+source = "git+https://github.com/TraftNZ/lopdf?rev=8d1a6618213f10dfc00999cd0e1b27bde49b3d4c#8d1a6618213f10dfc00999cd0e1b27bde49b3d4c"
 dependencies = [
  "aes",
  "bitflags 2.13.1",
